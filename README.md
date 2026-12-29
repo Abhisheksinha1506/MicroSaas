@@ -1,6 +1,6 @@
 # 🚀 Business Ideas Voting Platform
 
-[![Live Demo](https://img.shields.io/badge/demo-live-success)](file:///Users/abhisheksinha/Desktop/idea/index.html)
+[![Live Demo](https://img.shields.io/badge/demo-live-success)](index.html)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Supabase](https://img.shields.io/badge/database-Supabase-green)](https://supabase.com)
 [![Performance](https://img.shields.io/badge/performance-95%2B-brightgreen)](https://pagespeed.web.dev/)
