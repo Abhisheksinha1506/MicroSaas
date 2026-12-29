@@ -10,11 +10,32 @@
 
 ![Project Banner](https://via.placeholder.com/1200x400/17141d/ff8a00?text=Business+Ideas+Voting+Platform)
 
----
-
 
 ![MicroSaas Architecture](docs/architecture.svg)
 
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (JavaScript/CSS)"]
+        UI["package.json, index.html"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["debounce, showConfigurationMessage"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["HTTP/Fetch, Supabase"]
+        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
+
+---
 ## 📋 Table of Contents
 
 - [Overview](#overview)
