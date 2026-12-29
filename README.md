@@ -12,6 +12,9 @@
 
 ---
 
+
+![MicroSaas Architecture](docs/architecture.svg)
+
 ## 📋 Table of Contents
 
 - [Overview](#overview)
